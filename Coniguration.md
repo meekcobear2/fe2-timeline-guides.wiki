@@ -9,4 +9,8 @@
 - LocalTrigger_Touch (String)
 - LocalTrigger_Dormant (Boolean)
 
+# MISC
+- Touch_Debounce (Number)
+- RepeatOnCompletion (Boolean)
+
 
