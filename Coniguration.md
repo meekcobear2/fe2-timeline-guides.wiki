@@ -6,7 +6,7 @@
 - Trigger_Dormant (Boolean)
 
 # list of Configuration attributes local
--LocalTrigger_Touch (string)
--LocalTrigger_Dormant (Boolean)
+- LocalTrigger_Touch (String)
+- LocalTrigger_Dormant (Boolean)
 
 
