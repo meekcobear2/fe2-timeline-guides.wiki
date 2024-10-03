@@ -1,5 +1,5 @@
-configuration are a object. They help in the function of keyframes. There mostly found in buttons, Events, part collisions, and ETC
-These timelines below are for global local and Misc. These timelines are used in touch trigger attributes
+configuration are a object. They help in the function of keyframes. There mostly found in buttons, Events, part collisions, and ETC.
+These timelines below are for global, local and Misc. there used in touch trigger attributes.
 
 # list of Configuration attributes global 
 - Trigger_Delay  (Number)
