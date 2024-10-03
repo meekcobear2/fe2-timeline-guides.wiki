@@ -1,3 +1,5 @@
+XFrames act as the _keyframes_ for Timelines. Each one will play an individual function and is independent from each other.
+
 # List of XFrame Properties
 - XFrame_ApplyToDescendants (boolean)
 - XFrame_Length (number)
